@@ -1,4 +1,4 @@
-<a href="https://benross.ch"><img src="./eye.svg" width="100%" alt="Benjamin Rossetti, alias Benross : un œil dessiné en caractères ASCII qui regarde autour de lui et cligne"></a>
+<a href="https://benross.ch"><img src="./eye.svg" width="100%" alt="Benjamin Rossetti, alias Benross : Ross, un œil dessiné en caractères ASCII qui regarde autour de lui et cligne"></a>
 <img src="./svg/whoami.svg" width="100%" alt="$ whoami : Benjamin Rossetti, alias Benross, informaticien à Lausanne, Suisse">
 
 <p>
@@ -11,4 +11,4 @@
 <a><img src="./svg/06-discord.svg" width="100%" alt="06 · Discord, pseudo redox3447"></a>
 </p>
 
-<sub>L'œil est dessiné en caractères ASCII. Sur <a href="https://benross.ch">benross.ch</a>, il suit votre souris.</sub>
+<sub>L'œil s'appelle <b>Ross</b>. Il est dessiné en caractères ASCII. Sur <a href="https://benross.ch">benross.ch</a>, il suit votre souris, commente les liens et s'endort si vous ne bougez plus.</sub>
