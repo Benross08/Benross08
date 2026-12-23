@@ -15,9 +15,10 @@ LINKS = [
     ("01-site", "01", "benross.ch", "mon site", "https://benross.ch", False, None),
     ("02-grade", "02", "Grade", "grade.benross.ch", "https://grade.benross.ch", True, None),
     ("03-food", "03", "Food", "food.benross.ch", "https://food.benross.ch", False, None),
-    ("04-atlas", "04", "Atlas", "atlas.benross.ch", "https://atlas.benross.ch", False, "NOUVEAU"),
-    ("05-instagram", "05", "Instagram", "sw._.ben", "https://www.instagram.com/sw._.ben/", False, None),
-    ("06-discord", "06", "Discord", "redox3447", None, False, None),
+    ("04-atlas", "04", "Atlas", "atlas.benross.ch", "https://atlas.benross.ch", False, None),
+    ("05-toolkit", "05", "Toolkit", "toolkit.benross.ch", "https://toolkit.benross.ch", False, "NOUVEAU"),
+    ("06-instagram", "06", "Instagram", "sw._.ben", "https://www.instagram.com/sw._.ben/", False, None),
+    ("07-discord", "07", "Discord", "redox3447", None, False, None),
 ]
 
 
